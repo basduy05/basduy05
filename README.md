@@ -1,102 +1,66 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,2,3&height=250&section=header&text=Welcome%20to%20basduy05's%20Space!&fontSize=45&animation=twinkling&fontAlignY=35&desc=Software%20Developer%20&%20Designer&descAlignY=55&descAlign=50" alt="Header" />
+  <img src="./assets/hero-arcade.svg" width="100%" alt="basduy05 — Playful Neo-Brutalist Hero" />
 </div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=System.out.println(%22Hi+there,+I'm+basduy05!%22);A+Code+Crafter+from+Vietnam+%F0%9F%87%BB%F0%9F%87%B3;Aspiring+Developer+at+UTT+%F0%9F%8E%93;print(%22Let's+build+something+extraordinary!%22)" alt="Typing SVG" />
-</div>
-
-<br>
+<br />
 
 <p align="center">
-  <a href="https://linkedin.com/in/basduy05"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/basduy05"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://facebook.com/basduy05"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-  <a href="https://instagram.com/basduy05"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://youtube.com/c/basduy05"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://tiktok.com/@basduy05"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://linkedin.com/in/basduy05"><img src="./assets/btn-linkedin.svg" width="52" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://github.com/basduy05"><img src="./assets/btn-github.svg" width="52" alt="GitHub" /></a>&nbsp;
+  <a href="https://facebook.com/basduy05"><img src="./assets/btn-facebook.svg" width="52" alt="Facebook" /></a>&nbsp;
+  <a href="https://instagram.com/basduy05"><img src="./assets/btn-instagram.svg" width="52" alt="Instagram" /></a>&nbsp;
+  <a href="https://youtube.com/c/basduy05"><img src="./assets/btn-youtube.svg" width="52" alt="YouTube" /></a>&nbsp;
+  <a href="https://tiktok.com/@basduy05"><img src="./assets/btn-tiktok.svg" width="52" alt="TikTok" /></a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<table align="center" border="0" cellpadding="0" cellspacing="0" width="100%">
-  <tr>
-    <td width="65%" valign="top">
-      <h2>👨‍💻 About Me</h2>
-      <ul>
-        <li>🔭 <strong>Studying:</strong> University of Transport Technology (UTT)</li>
-        <li>🌱 <strong>Currently learning:</strong> <a href="https://isocpp.org/">C++</a> & <a href="https://www.java.com/">Java</a> (Spring Boot)</li>
-        <li>🎯 <strong>Goals:</strong> Master backend systems and cloud architecture</li>
-        <li>💬 <strong>Ask me about:</strong> Design, Code, or anything tech!</li>
-      </ul>
-    </td>
-    <td width="35%" align="center" valign="center">
-      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Light%20Skin%20Tone.png" width="150" alt="Coding Boy Emoji" />
-    </td>
-  </tr>
-</table>
-
-<br>
-
-## 🚀 Tech Arsenal
-
-> **Core Languages & Web**
-<p>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/> 
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#"/> 
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/> 
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/> 
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/> 
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/> 
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/> 
-  <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" alt=".NET"/>
-</p>
-
-> **Cloud & Infrastructure**
-<p>
-  <img src="https://img.shields.io/badge/Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" alt="Azure" /> 
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="Google Cloud" /> 
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" /> 
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-</p>
-
-> **Design & Media Production**
-<p>
-  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Ps" /> 
-  <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" alt="Ai" /> 
-  <img src="https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white" alt="Pr" /> 
-  <img src="https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white" alt="Ae" /> 
-  <img src="https://img.shields.io/badge/Lightroom-31A8FF?style=for-the-badge&logo=adobelightroom&logoColor=white" alt="Lr" /> 
-  <img src="https://img.shields.io/badge/InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=white" alt="Id" /> 
-  <img src="https://img.shields.io/badge/Adobe_XD-470137?style=for-the-badge&logo=adobexd&logoColor=FF61F6" alt="Xd" /> 
-  <img src="https://img.shields.io/badge/Audition-9999FF?style=for-the-badge&logo=adobeaudition&logoColor=white" alt="Au" /> 
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
-</p>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 📈 GitHub Analytics
-
-<br>
+<br />
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" height="150" alt="Dev Quote" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=basduy05&theme=tokyonight&hide_border=true" height="150" alt="Streak Stats" />
+  <img src="./assets/bento-focus.svg" width="100%" alt="Player Profile, AI20K K5 & Cloud Systems" />
 </div>
 
-<br>
+<br />
 
 <div align="center">
-  <img src="https://github-readme-stats-one.vercel.app/api?username=basduy05&theme=tokyonight&hide_border=true&show_icons=true" height="150" alt="GitHub Stats" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats-one.vercel.app/api/top-langs/?username=basduy05&theme=tokyonight&hide_border=true&layout=compact" height="150" alt="Top Languages" />
+  <img src="./assets/bento-projects.svg" width="100%" alt="Featured Projects — AutoCVAT, VINAI Traffic Vision, Healthcare AI" />
 </div>
 
-<br><br>
+<br />
 
 <div align="center">
+  <img src="./assets/tech-arsenal.svg" width="100%" alt="Tech Arsenal — SVG Icon Modules" />
+</div>
+
+<br />
+
+<div align="center">
+  <img height="162" src="https://github-readme-stats-one.vercel.app/api?username=basduy05&show_icons=true&border_radius=14&bg_color=FFFDF5&title_color=0A0A0A&icon_color=0A0A0A&text_color=18181B&ring_color=FFE500&border_color=0A0A0A" alt="GitHub Stats" />
+  &nbsp;&nbsp;
+  <img height="162" src="https://github-readme-streak-stats.herokuapp.com/?user=basduy05&border_radius=14&background=0A0A0A&ring=FFE500&fire=FFE500&currStreakLabel=FFE500&sideLabels=FFFDF5&currStreakNum=FFFDF5&sideNums=FFE500&dates=A1A1AA&stroke=FFE500&border=0A0A0A" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<div align="center">
+  <img height="162" src="https://github-readme-stats-one.vercel.app/api/top-langs/?username=basduy05&layout=compact&border_radius=14&bg_color=FFE500&title_color=0A0A0A&text_color=0A0A0A&border_color=0A0A0A" alt="Top Languages" />
+  &nbsp;&nbsp;
+  <img height="162" src="https://quotes-github-readme.vercel.app/api?type=horizontal&bg_color=FFFDF5&quote_color=0A0A0A&author_color=0A0A0A&accent_color=FFE500&border_color=0A0A0A" alt="Dev Quote" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/footer-arcade.svg" width="100%" alt="basduy05 Arcade Neo-Brutalist Footer" />
+</div>
+
+<p align="center">
   <a href="https://github.com/basduy05">
-    <img src="https://komarev.com/ghpvc/?username=basduy05&label=Profile%20Views&color=0e75b6&style=flat-square" alt="basduy05 profile views" />
+    <img src="https://komarev.com/ghpvc/?username=basduy05&label=PROFILE%20VIEWS&color=0A0A0A&style=for-the-badge" alt="Profile Views" />
+  </a>&nbsp;
+  <a href="https://github.com/basduy05?tab=followers">
+    <img src="https://img.shields.io/github/followers/basduy05?label=FOLLOWERS&style=for-the-badge&color=FFE500&labelColor=0A0A0A" alt="Followers" />
+  </a>&nbsp;
+  <a href="https://github.com/basduy05?tab=following">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/basduy05&query=$.following&label=FOLLOWING&style=for-the-badge&color=0A0A0A&labelColor=FFE500" alt="Following" />
   </a>
-</div>
+</p>

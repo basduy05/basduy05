@@ -1,0 +1,11 @@
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="YouTube">
+  <style>
+    @keyframes cornerBlink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.2; } }
+    .dot { animation: cornerBlink 1.6s steps(2) infinite; }
+    @media (prefers-reduced-motion: reduce) { .dot { animation: none !important; } }
+  </style>
+  <rect x="7" y="7" width="46" height="46" rx="11" fill="#0A0A0A"/>
+  <rect x="3" y="3" width="46" height="46" rx="11" fill="#FFE500" stroke="#0A0A0A" stroke-width="2.5"/>
+  <g transform="translate(2, 2)"><rect x="11.5" y="15.5" width="25" height="17" rx="4.5" fill="#0A0A0A"/><polygon points="22,20 22,28 29,24" fill="#FFE500"/></g>
+  <rect x="40" y="7" width="4" height="4" fill="#0A0A0A" class="dot"/>
+</svg>
