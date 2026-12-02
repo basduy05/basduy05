@@ -1,5 +1,5 @@
 <p align="left">
-  <a href="https://github.com/basduy05?tab=followers" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/followers/basduy05?label=FOLLOWERS&style=for-the-badge&color=FFE500&labelColor=0A0A0A&logo=github&logoColor=FFE500" alt="Followers" /></a> <a href="https://github.com/basduy05?tab=following" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/FOLLOWING-1-0A0A0A?style=for-the-badge&labelColor=FFE500&logo=github&logoColor=0A0A0A" alt="Following" /></a> <a href="https://github.com/basduy05" target="_blank" rel="noopener noreferrer"><img src="https://komarev.com/ghpvc/?username=basduy05&label=PROFILE%20VIEWS&color=0A0A0A&style=for-the-badge" alt="Profile Views" /></a>
+  <a href="https://github.com/basduy05?tab=followers" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/followers/basduy05?label=FOLLOWERS&style=for-the-badge&color=FFE500&labelColor=0A0A0A&logo=github&logoColor=FFE500" alt="Followers" /></a>&nbsp;<a href="https://github.com/basduy05?tab=following" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/FOLLOWING-1-0A0A0A?style=for-the-badge&labelColor=FFE500&logo=github&logoColor=0A0A0A" alt="Following" /></a>&nbsp;<a href="https://github.com/basduy05" target="_blank" rel="noopener noreferrer"><img src="https://komarev.com/ghpvc/?username=basduy05&label=PROFILE%20VIEWS&color=0A0A0A&style=for-the-badge" alt="Profile Views" /></a>
 </p>
 
 <div align="center">
@@ -15,29 +15,5 @@
 <br />
 
 <div align="center">
-  <img src="./assets/bento-focus.svg" width="100%" alt="Player Profile, Vision Engineering & Vibe Coding" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="./assets/bento-projects.svg" width="100%" alt="Featured Projects — Vision Tools & Agentic Apps" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="./assets/tech-arsenal.svg" width="100%" alt="Tech Arsenal — Pure SVG Icon Modules" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="./assets/stats-arcade.svg" width="100%" alt="GitHub Stats, Streak, Top Languages & Principle" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="./assets/footer-arcade.svg" width="100%" alt="basduy05 Arcade Neo-Brutalist Footer" />
+  <img src="./assets/arcade-board.svg?v=1" width="100%" alt="basduy05 — Neo-Brutalist Showcase Board" />
 </div>
