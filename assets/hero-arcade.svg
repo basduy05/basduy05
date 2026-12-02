@@ -145,7 +145,7 @@
     <rect x="10" y="5" width="4" height="4" fill="#0A0A0A"/>
     <rect x="4" y="12" width="10" height="3" fill="#0A0A0A"/>
   </g>
-  <text x="52" y="34" class="hd" fill="#FFE500" font-size="22" font-weight="700" letter-spacing="0.06em">BASDUY05.ROM // HANOI · VN</text>
+  <text x="52" y="34" class="hd" fill="#FFE500" font-size="22" font-weight="700" letter-spacing="0.06em">BASDUY05 // HANOI · VN</text>
 
   <!-- Topbar Right: Live Equalizer Bars + Pixel Dot -->
   <g transform="translate(760, 18)">
