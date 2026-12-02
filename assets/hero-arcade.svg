@@ -92,6 +92,22 @@
       0%, 49% { opacity: 1; }
       50%, 100% { opacity: 0.35; }
     }
+    @keyframes flagWave1 {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-1px); }
+    }
+    @keyframes flagWave2 {
+      0%, 100% { transform: translateY(0.5px); }
+      50% { transform: translateY(-2px); }
+    }
+    @keyframes flagWave3 {
+      0%, 100% { transform: translateY(-1.5px); }
+      50% { transform: translateY(1.5px); }
+    }
+    @keyframes flagWave4 {
+      0%, 100% { transform: translateY(1.5px); }
+      50% { transform: translateY(-2px); }
+    }
     @keyframes glintPass {
       0% { transform: translateX(-260px) skewX(-20deg); }
       32%, 100% { transform: translateX(1100px) skewX(-20deg); }
@@ -112,10 +128,14 @@
     .r3 { animation: role3 9s steps(6) infinite; }
     .gear { transform-origin: 830px 93px; animation: spinGear 8s steps(16) infinite; }
     .xp-blink { animation: xpPulse 1s steps(2) infinite; }
+    .fw1 { animation: flagWave1 0.9s steps(3) infinite; }
+    .fw2 { animation: flagWave2 0.9s steps(3) 0.15s infinite; }
+    .fw3 { animation: flagWave3 0.9s steps(3) 0.3s infinite; }
+    .fw4 { animation: flagWave4 0.9s steps(3) 0.45s infinite; }
     .glint { animation: glintPass 6.5s ease-in-out infinite; }
 
     @media (prefers-reduced-motion: reduce) {
-      .caro-bg, .eq1, .eq2, .eq3, .eq4, .eq5, .sticker, .twinkle-a, .twinkle-b, .cursor, .r1, .r2, .r3, .gear, .xp-blink, .glint {
+      .caro-bg, .eq1, .eq2, .eq3, .eq4, .eq5, .sticker, .twinkle-a, .twinkle-b, .cursor, .r1, .r2, .r3, .gear, .xp-blink, .fw1, .fw2, .fw3, .fw4, .glint {
         animation: none !important;
       }
       .r1 { opacity: 1; transform: none; }
@@ -145,7 +165,40 @@
     <rect x="10" y="5" width="4" height="4" fill="#0A0A0A"/>
     <rect x="4" y="12" width="10" height="3" fill="#0A0A0A"/>
   </g>
-  <text x="52" y="34" class="hd" fill="#FFE500" font-size="22" font-weight="700" letter-spacing="0.06em">BASDUY05 // HANOI · VN</text>
+  <text x="52" y="34" class="hd" fill="#FFE500" font-size="22" font-weight="700" letter-spacing="0.06em">BASDUY05 // HANOI · VIETNAM</text>
+
+  <!-- Waving Pixel Vietnam Flag -->
+  <g transform="translate(298, 17)">
+    <!-- Pixel Flagpole -->
+    <rect x="0" y="0" width="2.5" height="22" fill="#FFFDF5"/>
+    <rect x="-0.5" y="-1" width="3.5" height="2.5" fill="#FFE500"/>
+    <!-- Slice 1 -->
+    <g class="fw1">
+      <rect x="3" y="1" width="6.4" height="16" fill="#DA251D"/>
+    </g>
+    <!-- Slice 2 (Left half of pixel star) -->
+    <g class="fw2">
+      <rect x="9" y="1" width="6.4" height="16" fill="#DA251D"/>
+      <rect x="13" y="3.5" width="2.4" height="2" fill="#FFE500"/>
+      <rect x="9" y="6" width="6.4" height="2" fill="#FFE500"/>
+      <rect x="11" y="8" width="4.4" height="2" fill="#FFE500"/>
+      <rect x="10" y="10" width="4.4" height="2" fill="#FFE500"/>
+      <rect x="9.5" y="12" width="2.5" height="2" fill="#FFE500"/>
+    </g>
+    <!-- Slice 3 (Right half of pixel star) -->
+    <g class="fw3">
+      <rect x="15" y="1" width="6.4" height="16" fill="#DA251D"/>
+      <rect x="15" y="3.5" width="2" height="2" fill="#FFE500"/>
+      <rect x="15" y="6" width="6" height="2" fill="#FFE500"/>
+      <rect x="15" y="8" width="4" height="2" fill="#FFE500"/>
+      <rect x="16" y="10" width="4" height="2" fill="#FFE500"/>
+      <rect x="18" y="12" width="2.5" height="2" fill="#FFE500"/>
+    </g>
+    <!-- Slice 4 (Trailing edge with slight shadow fold) -->
+    <g class="fw4">
+      <rect x="21" y="1" width="6" height="16" fill="#C41E17"/>
+    </g>
+  </g>
 
   <!-- Topbar Right: Live Equalizer Bars + Pixel Dot -->
   <g transform="translate(760, 18)">
