@@ -3,7 +3,7 @@
 </p>
 
 <div align="center">
-  <img src="./assets/hero-arcade.svg" width="100%" alt="basduy05 — Playful Neo-Brutalist Hero" />
+  <img src="./assets/hero-arcade.svg?v=3" width="100%" alt="basduy05 — Playful Neo-Brutalist Hero" />
 </div>
 
 <br />
