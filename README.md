@@ -27,7 +27,6 @@
         <li>🔭 <strong>Studying:</strong> University of Transport Technology (UTT)</li>
         <li>🌱 <strong>Currently learning:</strong> <a href="https://isocpp.org/">C++</a> & <a href="https://www.java.com/">Java</a> (Spring Boot)</li>
         <li>🎯 <strong>Goals:</strong> Master backend systems and cloud architecture</li>
-        <li>⚡ <strong>Fun fact:</strong> Đam mê code hệ thống lớn nhưng rất thích dẫn tour lịch sử Hà Nội và review nước hoa!</li>
         <li>💬 <strong>Ask me about:</strong> Design, Code, or anything tech!</li>
       </ul>
     </td>
