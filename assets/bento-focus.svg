@@ -1,8 +1,15 @@
-<svg width="900" height="348" viewBox="0 0 900 348" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Player Profile and Recent Work">
+<svg width="900" height="356" viewBox="0 0 900 356" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Player Profile and Anonymized Capabilities">
   <defs>
-    <pattern id="dotPaper" width="18" height="18" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#0A0A0A" fill-opacity="0.08"/>
+    <pattern id="caroPaper" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#0A0A0A" stroke-opacity="0.075" stroke-width="1"/>
     </pattern>
+    <pattern id="caroGold" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#0A0A0A" stroke-opacity="0.12" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.3" fill="#0A0A0A" fill-opacity="0.18"/>
+    </pattern>
+    <clipPath id="leftClip"><rect x="6" y="6" width="384" height="336" rx="16"/></clipPath>
+    <clipPath id="topRightClip"><rect x="408" y="6" width="478" height="160" rx="16"/></clipPath>
+    <clipPath id="botRightClip"><rect x="408" y="182" width="478" height="160" rx="16"/></clipPath>
   </defs>
   <style>
     
@@ -37,6 +44,10 @@
     .hd { font-family: 'Handjet', 'Segoe UI', monospace; }
     .bd { font-family: 'Manrope', 'Segoe UI', system-ui, sans-serif; }
     
+    @keyframes caroMove {
+      from { transform: translate(0px, 0px); }
+      to { transform: translate(24px, 24px); }
+    }
     @keyframes radarSpin {
       from { transform: rotate(0deg); }
       to { transform: rotate(360deg); }
@@ -66,151 +77,171 @@
       50%, 100% { opacity: 0.45; }
     }
 
-    .radar { transform-origin: 816px 104px; animation: radarSpin 4s linear infinite; }
+    .caro-slow { animation: caroMove 4.2s linear infinite; }
+    .radar { transform-origin: 816px 106px; animation: radarSpin 4s linear infinite; }
     .blip { animation: blipPulse 1.8s ease-in-out infinite; }
     .pkt-a { animation: packetMoveA 1.6s steps(8) infinite; }
     .pkt-b { animation: packetMoveB 1.6s steps(8) 0.8s infinite; }
     .b-end1 { animation: blockGlow 1.5s steps(2) infinite; }
-    .b-end2 { animation: blockGlow 1.5s steps(2) 0.4s infinite; }
-    .b-end3 { animation: blockGlow 1.5s steps(2) 0.8s infinite; }
+    .b-end2 { animation: blockGlow 1.5s steps(2) 0.35s infinite; }
+    .b-end3 { animation: blockGlow 1.5s steps(2) 0.7s infinite; }
+    .b-end4 { animation: blockGlow 1.5s steps(2) 1.05s infinite; }
     .visor { animation: visorGlint 1.8s steps(2) infinite; }
 
     @media (prefers-reduced-motion: reduce) {
-      .radar, .blip, .pkt-a, .pkt-b, .b-end1, .b-end2, .b-end3, .visor { animation: none !important; }
+      .caro-slow, .radar, .blip, .pkt-a, .pkt-b, .b-end1, .b-end2, .b-end3, .b-end4, .visor { animation: none !important; }
     }
   </style>
 
-  <!-- LEFT CARD: 01 // PLAYER PROFILE (Cream Paper + Yellow Header) -->
-  <rect x="12" y="12" width="384" height="328" rx="16" fill="#0A0A0A"/>
-  <rect x="6" y="6" width="384" height="328" rx="16" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="3"/>
-  <rect x="6" y="6" width="384" height="328" rx="16" fill="url(#dotPaper)"/>
-  <rect x="6" y="6" width="384" height="40" rx="13" fill="#0A0A0A"/>
-  <rect x="6" y="34" width="384" height="12" fill="#0A0A0A"/>
-  <text x="26" y="32" class="hd" fill="#FFE500" font-size="21" font-weight="700" letter-spacing="0.06em">01 // PLAYER PROFILE</text>
+  <!-- LEFT CARD: 01 // PLAYER PROFILE -->
+  <rect x="12" y="12" width="384" height="336" rx="16" fill="#0A0A0A"/>
+  <rect x="6" y="6" width="384" height="336" rx="16" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="3"/>
+  <g clip-path="url(#leftClip)">
+    <rect x="-24" y="-24" width="440" height="390" fill="url(#caroPaper)" class="caro-slow"/>
+  </g>
+  <rect x="6" y="6" width="384" height="38" rx="13" fill="#0A0A0A"/>
+  <rect x="6" y="32" width="384" height="12" fill="#0A0A0A"/>
+  <text x="26" y="31" class="hd" fill="#FFE500" font-size="21" font-weight="700" letter-spacing="0.06em">01 // PLAYER PROFILE</text>
 
-  <!-- Vector Pixel Coder Avatar Badge -->
-  <g transform="translate(26, 62)">
-    <rect x="3" y="3" width="52" height="52" rx="10" fill="#0A0A0A"/>
-    <rect x="0" y="0" width="52" height="52" rx="10" fill="#FFE500" stroke="#0A0A0A" stroke-width="2.5"/>
-    <!-- Pixel Sunglasses / Visor -->
-    <rect x="10" y="16" width="32" height="11" rx="2" fill="#0A0A0A"/>
-    <rect x="13" y="19" width="10" height="5" fill="#FFE500" class="visor"/>
-    <rect x="29" y="19" width="10" height="5" fill="#FFE500" class="visor"/>
-    <rect x="19" y="35" width="14" height="4" rx="1" fill="#0A0A0A"/>
+  <g transform="translate(26, 58)">
+    <rect x="3" y="3" width="50" height="50" rx="10" fill="#0A0A0A"/>
+    <rect x="0" y="0" width="50" height="50" rx="10" fill="#FFE500" stroke="#0A0A0A" stroke-width="2.5"/>
+    <rect x="9" y="15" width="32" height="11" rx="2" fill="#0A0A0A"/>
+    <rect x="12" y="18" width="10" height="5" fill="#FFE500" class="visor"/>
+    <rect x="28" y="18" width="10" height="5" fill="#FFE500" class="visor"/>
+    <rect x="18" y="34" width="14" height="4" rx="1" fill="#0A0A0A"/>
   </g>
 
-  <text x="92" y="84" class="hd" fill="#0A0A0A" font-size="28" font-weight="800">NGUYỄN BÁ DUY</text>
-  <text x="92" y="106" class="bd" fill="#27272A" font-size="13" font-weight="700">IT Student @ UTT · Class 74DCTT</text>
+  <text x="90" y="79" class="hd" fill="#0A0A0A" font-size="27" font-weight="800">NGUYỄN BÁ DUY</text>
+  <text x="90" y="100" class="bd" fill="#27272A" font-size="12.5" font-weight="700">Software Dev · AI Builder · UTT</text>
 
-  <text x="26" y="142" class="bd" fill="#18181B" font-size="13" font-weight="600">
-    Building Computer Vision pipelines, scalable
+  <text x="26" y="132" class="bd" fill="#18181B" font-size="12.5" font-weight="600">
+    Crafting Vision pipelines, prompt-driven apps
   </text>
-  <text x="26" y="160" class="bd" fill="#18181B" font-size="13" font-weight="600">
-    backend services &amp; crisp retro-modern UIs.
+  <text x="26" y="149" class="bd" fill="#18181B" font-size="12.5" font-weight="600">
+    &amp; retro-modern interfaces with craft.
   </text>
 
-  <!-- Chunky Segmented Skill Bar 1 -->
-  <text x="26" y="192" class="bd" fill="#0A0A0A" font-size="12.5" font-weight="800">Vision &amp; Data-Centric AI</text>
-  <text x="368" y="192" class="hd" fill="#0A0A0A" font-size="16" font-weight="700" text-anchor="end">YOLO · SAM 2 · 3D</text>
-  <rect x="26" y="199" width="342" height="16" rx="4" fill="#0A0A0A"/>
-  <g transform="translate(30, 202)">
-    <rect x="0" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="30" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="60" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="90" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="120" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="150" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="180" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="210" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="240" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="270" y="0" width="26" height="10" fill="#FFE500" class="b-end1"/>
-    <rect x="300" y="0" width="32" height="10" fill="#27272A"/>
+  <!-- 4 Segmented RPG Bars (Including Prompt & Vibe Coding!) -->
+  <text x="26" y="177" class="bd" fill="#0A0A0A" font-size="12" font-weight="800">Vision &amp; Data AI</text>
+  <text x="368" y="177" class="hd" fill="#0A0A0A" font-size="15.5" font-weight="700" text-anchor="end">YOLO · SAM · 3D</text>
+  <rect x="26" y="183" width="342" height="14" rx="4" fill="#0A0A0A"/>
+  <g transform="translate(30, 186)">
+    <rect x="0" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="30" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="60" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="90" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="120" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="150" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="180" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="210" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="240" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="270" y="0" width="26" height="8" fill="#FFE500" class="b-end1"/>
+    <rect x="300" y="0" width="32" height="8" fill="#27272A"/>
   </g>
 
-  <!-- Chunky Segmented Skill Bar 2 -->
-  <text x="26" y="238" class="bd" fill="#0A0A0A" font-size="12.5" font-weight="800">Backend &amp; Cloud Systems</text>
-  <text x="368" y="238" class="hd" fill="#0A0A0A" font-size="16" font-weight="700" text-anchor="end">SPRING · FASTAPI</text>
-  <rect x="26" y="245" width="342" height="16" rx="4" fill="#0A0A0A"/>
-  <g transform="translate(30, 248)">
-    <rect x="0" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="30" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="60" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="90" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="120" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="150" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="180" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="210" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="240" y="0" width="26" height="10" fill="#FFE500" class="b-end2"/>
-    <rect x="270" y="0" width="26" height="10" fill="#27272A"/>
-    <rect x="300" y="0" width="32" height="10" fill="#27272A"/>
+  <text x="26" y="218" class="bd" fill="#0A0A0A" font-size="12" font-weight="800">Prompt &amp; Vibe Coding</text>
+  <text x="368" y="218" class="hd" fill="#0A0A0A" font-size="15.5" font-weight="700" text-anchor="end">AGENTS · WORKFLOWS</text>
+  <rect x="26" y="224" width="342" height="14" rx="4" fill="#0A0A0A"/>
+  <g transform="translate(30, 227)">
+    <rect x="0" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="30" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="60" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="90" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="120" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="150" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="180" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="210" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="240" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="270" y="0" width="26" height="8" fill="#FFE500" class="b-end2"/>
+    <rect x="300" y="0" width="32" height="8" fill="#27272A"/>
   </g>
 
-  <!-- Chunky Segmented Skill Bar 3 -->
-  <text x="26" y="284" class="bd" fill="#0A0A0A" font-size="12.5" font-weight="800">Visual &amp; Motion Design</text>
-  <text x="368" y="284" class="hd" fill="#0A0A0A" font-size="16" font-weight="700" text-anchor="end">PS · AI · AE · UI</text>
-  <rect x="26" y="291" width="342" height="16" rx="4" fill="#0A0A0A"/>
-  <g transform="translate(30, 294)">
-    <rect x="0" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="30" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="60" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="90" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="120" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="150" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="180" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="210" y="0" width="26" height="10" fill="#FFE500"/>
-    <rect x="240" y="0" width="26" height="10" fill="#FFE500" class="b-end3"/>
-    <rect x="270" y="0" width="26" height="10" fill="#27272A"/>
-    <rect x="300" y="0" width="32" height="10" fill="#27272A"/>
+  <text x="26" y="259" class="bd" fill="#0A0A0A" font-size="12" font-weight="800">Backend &amp; Cloud</text>
+  <text x="368" y="259" class="hd" fill="#0A0A0A" font-size="15.5" font-weight="700" text-anchor="end">SPRING · FASTAPI</text>
+  <rect x="26" y="265" width="342" height="14" rx="4" fill="#0A0A0A"/>
+  <g transform="translate(30, 268)">
+    <rect x="0" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="30" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="60" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="90" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="120" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="150" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="180" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="210" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="240" y="0" width="26" height="8" fill="#FFE500" class="b-end3"/>
+    <rect x="270" y="0" width="26" height="8" fill="#27272A"/>
+    <rect x="300" y="0" width="32" height="8" fill="#27272A"/>
   </g>
 
-  <!-- RIGHT TOP CARD: 02 // AI20K K5 (VINAI TRACK) + Animated LiDAR Radar -->
-  <rect x="414" y="12" width="478" height="156" rx="16" fill="#0A0A0A"/>
-  <rect x="408" y="6" width="478" height="156" rx="16" fill="#FFE500" stroke="#0A0A0A" stroke-width="3"/>
+  <text x="26" y="300" class="bd" fill="#0A0A0A" font-size="12" font-weight="800">Visual &amp; Motion UI</text>
+  <text x="368" y="300" class="hd" fill="#0A0A0A" font-size="15.5" font-weight="700" text-anchor="end">PS · AI · AE · FIGMA</text>
+  <rect x="26" y="306" width="342" height="14" rx="4" fill="#0A0A0A"/>
+  <g transform="translate(30, 309)">
+    <rect x="0" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="30" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="60" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="90" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="120" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="150" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="180" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="210" y="0" width="26" height="8" fill="#FFE500"/>
+    <rect x="240" y="0" width="26" height="8" fill="#FFE500" class="b-end4"/>
+    <rect x="270" y="0" width="26" height="8" fill="#27272A"/>
+    <rect x="300" y="0" width="32" height="8" fill="#27272A"/>
+  </g>
+
+  <!-- RIGHT TOP CARD: 02 // AI & VISION PIPELINES (Anonymized) -->
+  <rect x="414" y="12" width="478" height="160" rx="16" fill="#0A0A0A"/>
+  <rect x="408" y="6" width="478" height="160" rx="16" fill="#FFE500" stroke="#0A0A0A" stroke-width="3"/>
+  <g clip-path="url(#topRightClip)">
+    <rect x="384" y="-18" width="526" height="200" fill="url(#caroGold)" class="caro-slow"/>
+  </g>
   <rect x="408" y="6" width="478" height="36" rx="13" fill="#0A0A0A"/>
   <rect x="408" y="30" width="478" height="12" fill="#0A0A0A"/>
-  <text x="428" y="30" class="hd" fill="#FFE500" font-size="20" font-weight="700" letter-spacing="0.06em">02 // RECENT SPRINT · AI20K K5 (VINAI)</text>
+  <text x="428" y="30" class="hd" fill="#FFE500" font-size="20" font-weight="700" letter-spacing="0.06em">02 // AI &amp; VISION ENGINEERING</text>
 
-  <text x="428" y="68" class="hd" fill="#0A0A0A" font-size="26" font-weight="800">17 L2–L3 LABS &amp; AUTONOMOUS VISION</text>
-  <text x="428" y="92" class="bd" fill="#0A0A0A" font-size="13" font-weight="700">• 3D LiDAR PointPillars &amp; Synthetic Sim GenAI</text>
-  <text x="428" y="114" class="bd" fill="#0A0A0A" font-size="13" font-weight="700">• Small-Object Failure Mining (CLIP / DINOv2)</text>
-  <text x="428" y="136" class="bd" fill="#0A0A0A" font-size="13" font-weight="700">• AutoQC Pipeline, CVAT &amp; SAM 2 Pre-labeling</text>
+  <text x="428" y="68" class="hd" fill="#0A0A0A" font-size="25" font-weight="800">DATA-CENTRIC VISION &amp; AUTO-LABELING</text>
+  <text x="428" y="92" class="bd" fill="#0A0A0A" font-size="13" font-weight="700">• 2D/3D Detection, Segmentation &amp; Pose</text>
+  <text x="428" y="114" class="bd" fill="#0A0A0A" font-size="13" font-weight="700">• Synthetic Simulation &amp; Failure Mining</text>
+  <text x="428" y="136" class="bd" fill="#0A0A0A" font-size="13" font-weight="700">• Automated QC &amp; AI Pre-Labeling Tools</text>
 
   <!-- Animated Radar SVG -->
-  <circle cx="816" cy="104" r="40" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="2.5"/>
-  <circle cx="816" cy="104" r="28" fill="none" stroke="#FFE500" stroke-opacity="0.35" stroke-width="1.2"/>
-  <circle cx="816" cy="104" r="14" fill="none" stroke="#FFE500" stroke-opacity="0.35" stroke-width="1.2"/>
-  <line x1="776" y1="104" x2="856" y2="104" stroke="#FFE500" stroke-opacity="0.25" stroke-width="1"/>
-  <line x1="816" y1="64" x2="816" y2="144" stroke="#FFE500" stroke-opacity="0.25" stroke-width="1"/>
+  <circle cx="816" cy="106" r="40" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="2.5"/>
+  <circle cx="816" cy="106" r="28" fill="none" stroke="#FFE500" stroke-opacity="0.35" stroke-width="1.2"/>
+  <circle cx="816" cy="106" r="14" fill="none" stroke="#FFE500" stroke-opacity="0.35" stroke-width="1.2"/>
+  <line x1="776" y1="106" x2="856" y2="106" stroke="#FFE500" stroke-opacity="0.25" stroke-width="1"/>
+  <line x1="816" y1="66" x2="816" y2="146" stroke="#FFE500" stroke-opacity="0.25" stroke-width="1"/>
   <g class="radar">
-    <path d="M816 104 L816 66 A38 38 0 0 1 848 84 Z" fill="#FFE500" fill-opacity="0.32"/>
-    <line x1="816" y1="104" x2="816" y2="66" stroke="#FFE500" stroke-width="2"/>
+    <path d="M816 106 L816 68 A38 38 0 0 1 848 86 Z" fill="#FFE500" fill-opacity="0.32"/>
+    <line x1="816" y1="106" x2="816" y2="68" stroke="#FFE500" stroke-width="2"/>
   </g>
-  <circle cx="834" cy="90" r="3.5" fill="#FFE500" class="blip"/>
-  <circle cx="800" cy="118" r="2.5" fill="#FFFDF5"/>
+  <circle cx="834" cy="92" r="3.5" fill="#FFE500" class="blip"/>
+  <circle cx="800" cy="120" r="2.5" fill="#FFFDF5"/>
 
-  <!-- RIGHT BOTTOM CARD: 03 // SYSTEMS & CLOUD + Animated Data Pipeline -->
-  <rect x="414" y="184" width="478" height="156" rx="16" fill="#0A0A0A"/>
-  <rect x="408" y="178" width="478" height="156" rx="16" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="3"/>
-  <rect x="408" y="178" width="478" height="36" rx="13" fill="#0A0A0A"/>
-  <rect x="408" y="202" width="478" height="12" fill="#0A0A0A"/>
-  <text x="428" y="202" class="hd" fill="#FFE500" font-size="20" font-weight="700" letter-spacing="0.06em">03 // FULL-STACK &amp; CLOUD ARCHITECTURE</text>
+  <!-- RIGHT BOTTOM CARD: 03 // VIBE CODING & ARCHITECTURE (Anonymized) -->
+  <rect x="414" y="188" width="478" height="160" rx="16" fill="#0A0A0A"/>
+  <rect x="408" y="182" width="478" height="160" rx="16" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="3"/>
+  <g clip-path="url(#botRightClip)">
+    <rect x="384" y="158" width="526" height="200" fill="url(#caroPaper)" class="caro-slow"/>
+  </g>
+  <rect x="408" y="182" width="478" height="36" rx="13" fill="#0A0A0A"/>
+  <rect x="408" y="206" width="478" height="12" fill="#0A0A0A"/>
+  <text x="428" y="206" class="hd" fill="#FFE500" font-size="20" font-weight="700" letter-spacing="0.06em">03 // VIBE CODING &amp; ARCHITECTURE</text>
 
-  <text x="428" y="240" class="hd" fill="#0A0A0A" font-size="26" font-weight="800">BACKEND, APIs &amp; MULTIMODAL APPS</text>
-  <text x="428" y="264" class="bd" fill="#18181B" font-size="13" font-weight="700">• Healthcare AI: Next.js 14 · FastAPI · PhoBERT</text>
-  <text x="428" y="286" class="bd" fill="#18181B" font-size="13" font-weight="700">• Enterprise Core: Java Spring Boot · C# · C++</text>
-  <text x="428" y="308" class="bd" fill="#18181B" font-size="13" font-weight="700">• Data &amp; Infra: PostgreSQL · Docker · GCP · Azure</text>
+  <text x="428" y="244" class="hd" fill="#0A0A0A" font-size="25" font-weight="800">AI-NATIVE DEV, BACKEND &amp; CLOUD</text>
+  <text x="428" y="268" class="bd" fill="#18181B" font-size="13" font-weight="700">• Prompt Engineering &amp; Agentic Workflows</text>
+  <text x="428" y="290" class="bd" fill="#18181B" font-size="13" font-weight="700">• Multimodal Apps: Next.js, FastAPI, OCR/STT</text>
+  <text x="428" y="312" class="bd" fill="#18181B" font-size="13" font-weight="700">• Core Systems: Spring Boot, C#, C++, Docker</text>
 
-  <!-- Animated Packet Pipeline (Client -> API -> DB) -->
-  <g transform="translate(744, 232)">
+  <!-- Animated Packet Pipeline -->
+  <g transform="translate(744, 236)">
     <rect x="0" y="0" width="124" height="76" rx="10" fill="#0A0A0A"/>
-    <!-- Left Node: API -->
     <rect x="10" y="22" width="28" height="32" rx="4" fill="#FFE500"/>
     <path d="M16 32 H32 M16 38 H32 M16 44 H26" stroke="#0A0A0A" stroke-width="2.2"/>
-    <!-- Track -->
     <line x1="42" y1="38" x2="84" y2="38" stroke="#FFE500" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="4 4"/>
     <rect x="42" y="34" width="7" height="7" fill="#FFE500" class="pkt-a"/>
     <rect x="42" y="34" width="7" height="7" fill="#FFFDF5" class="pkt-b"/>
-    <!-- Right Node: Cloud/DB -->
     <ellipse cx="100" cy="27" rx="14" ry="5" fill="#FFE500"/>
     <path d="M86 27 V47 C86 50 92 52 100 52 C108 52 114 50 114 47 V27" fill="none" stroke="#FFE500" stroke-width="2.5"/>
     <path d="M86 37 C86 40 92 42 100 42 C108 42 114 40 114 37" fill="none" stroke="#FFE500" stroke-width="2"/>
