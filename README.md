@@ -1,4 +1,4 @@
-<p align="left">
+<p align="center">
   <a href="https://github.com/basduy05?tab=followers" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/followers/basduy05?label=FOLLOWERS&style=for-the-badge&color=FFE500&labelColor=0A0A0A&logo=github&logoColor=FFE500" alt="Followers" /></a>&nbsp;<a href="https://github.com/basduy05?tab=following" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/FOLLOWING-1-0A0A0A?style=for-the-badge&labelColor=FFE500&logo=github&logoColor=0A0A0A" alt="Following" /></a>&nbsp;<a href="https://github.com/basduy05" target="_blank" rel="noopener noreferrer"><img src="https://komarev.com/ghpvc/?username=basduy05&label=PROFILE%20VIEWS&color=0A0A0A&style=for-the-badge" alt="Profile Views" /></a>
 </p>
 
