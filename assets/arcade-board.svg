@@ -1,13 +1,28 @@
-<svg width="900" height="1408" viewBox="0 0 900 1408" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="basduy05 — Unified Neo-Brutalist Showcase Board">
+<svg width="900" height="1742" viewBox="0 0 900 1742" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="basduy05 — Full Unified Neo-Brutalist Showcase Board">
   <defs>
     <pattern id="boardCaro" width="28" height="28" patternUnits="userSpaceOnUse">
       <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#0A0A0A" stroke-opacity="0.09" stroke-width="1.2"/>
       <circle cx="0" cy="0" r="1.4" fill="#0A0A0A" fill-opacity="0.14"/>
     </pattern>
     <clipPath id="boardClip">
-      <rect x="4" y="4" width="880" height="1388" rx="22"/>
+      <rect x="4" y="4" width="880" height="1722" rx="22"/>
     </clipPath>
     
+    <!-- Animated Caro Grid Pattern -->
+    <pattern id="caroYellow" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#0A0A0A" stroke-opacity="0.13" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="1.6" fill="#0A0A0A" fill-opacity="0.2"/>
+    </pattern>
+    <clipPath id="heroFrameClip">
+      <rect x="6" y="6" width="880" height="312" rx="18"/>
+    </clipPath>
+    <linearGradient id="arcadeGlint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  
+
     <pattern id="caroPaper" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#0A0A0A" stroke-opacity="0.075" stroke-width="1"/>
     </pattern>
@@ -94,6 +109,110 @@
     .hd { font-family: 'Handjet', 'Segoe UI', monospace; }
     .bd { font-family: 'Manrope', 'Segoe UI', system-ui, sans-serif; }
     
+
+    
+    @keyframes caroDrift {
+      from { transform: translate(0px, 0px); }
+      to { transform: translate(28px, 28px); }
+    }
+    @keyframes eq1 { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
+    @keyframes eq2 { 0%, 100% { transform: scaleY(0.95); } 50% { transform: scaleY(0.3); } }
+    @keyframes eq3 { 0%, 100% { transform: scaleY(0.5); } 50% { transform: scaleY(1); } }
+    @keyframes eq4 { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.4); } }
+    @keyframes eq5 { 0%, 100% { transform: scaleY(0.4); } 50% { transform: scaleY(0.88); } }
+    @keyframes stickerTilt {
+      0%, 100% { transform: rotate(-2.5deg) translateY(0px); }
+      50% { transform: rotate(2.5deg) translateY(-3px); }
+    }
+    @keyframes pixelBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.15; }
+    }
+    @keyframes cursorStep {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes role1 {
+      0%, 29% { opacity: 1; transform: translateY(0); }
+      33%, 96% { opacity: 0; transform: translateY(-8px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes role2 {
+      0%, 31% { opacity: 0; transform: translateY(8px); }
+      35%, 62% { opacity: 1; transform: translateY(0); }
+      66%, 100% { opacity: 0; transform: translateY(-8px); }
+    }
+    @keyframes role3 {
+      0%, 64% { opacity: 0; transform: translateY(8px); }
+      68%, 95% { opacity: 1; transform: translateY(0); }
+      100% { opacity: 0; transform: translateY(-8px); }
+    }
+    @keyframes spinGear {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes xpPulse {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.35; }
+    }
+    @keyframes flagWave1 {
+      0%, 100% { transform: translateY(0px); }
+      25% { transform: translateY(-0.6px); }
+      50% { transform: translateY(0px); }
+      75% { transform: translateY(0.6px); }
+    }
+    @keyframes flagWave2 {
+      0%, 100% { transform: translateY(0px); }
+      25% { transform: translateY(-1.2px); }
+      50% { transform: translateY(0px); }
+      75% { transform: translateY(1.2px); }
+    }
+    @keyframes flagWave3 {
+      0%, 100% { transform: translateY(0px); }
+      25% { transform: translateY(-1.8px); }
+      50% { transform: translateY(0px); }
+      75% { transform: translateY(1.8px); }
+    }
+    @keyframes flagWave4 {
+      0%, 100% { transform: translateY(0px); }
+      25% { transform: translateY(-2.4px); }
+      50% { transform: translateY(0px); }
+      75% { transform: translateY(2.4px); }
+    }
+    @keyframes glintPass {
+      0% { transform: translateX(-260px) skewX(-20deg); }
+      32%, 100% { transform: translateX(1100px) skewX(-20deg); }
+    }
+
+    .caro-bg { animation: caroDrift 3.6s linear infinite; }
+    .eq1 { transform-origin: 0 18px; animation: eq1 0.8s steps(4) infinite; }
+    .eq2 { transform-origin: 0 18px; animation: eq2 0.7s steps(4) infinite; }
+    .eq3 { transform-origin: 0 18px; animation: eq3 0.9s steps(4) infinite; }
+    .eq4 { transform-origin: 0 18px; animation: eq4 0.65s steps(4) infinite; }
+    .eq5 { transform-origin: 0 18px; animation: eq5 0.85s steps(4) infinite; }
+    .sticker { transform-origin: 482px 92px; animation: stickerTilt 3.2s cubic-bezier(0.34, 1.56, 0.64, 1) infinite; }
+    .twinkle-a { animation: pixelBlink 1.2s steps(2) infinite; }
+    .twinkle-b { animation: pixelBlink 1.6s steps(2) 0.5s infinite; }
+    .cursor { animation: cursorStep 0.9s steps(1) infinite; }
+    .r1 { animation: role1 9s steps(6) infinite; }
+    .r2 { animation: role2 9s steps(6) infinite; }
+    .r3 { animation: role3 9s steps(6) infinite; }
+    .gear { transform-origin: 830px 93px; animation: spinGear 8s steps(16) infinite; }
+    .xp-blink { animation: xpPulse 1s steps(2) infinite; }
+    .fw1 { animation: flagWave1 1.2s ease-in-out 0s infinite; }
+    .fw2 { animation: flagWave2 1.2s ease-in-out -0.9s infinite; }
+    .fw3 { animation: flagWave3 1.2s ease-in-out -0.6s infinite; }
+    .fw4 { animation: flagWave4 1.2s ease-in-out -0.3s infinite; }
+    .glint { animation: glintPass 6.5s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .caro-bg, .eq1, .eq2, .eq3, .eq4, .eq5, .sticker, .twinkle-a, .twinkle-b, .cursor, .r1, .r2, .r3, .gear, .xp-blink, .fw1, .fw2, .fw3, .fw4, .glint {
+        animation: none !important;
+      }
+      .r1 { opacity: 1; transform: none; }
+      .r2, .r3 { opacity: 0; }
+    }
+  
 
     
     @keyframes caroMove {
@@ -248,14 +367,184 @@
   </style>
 
   <!-- Outer Yellow Offset Shadow -->
-  <rect x="14" y="14" width="880" height="1388" rx="22" fill="#FFE500" stroke="#0A0A0A" stroke-width="3.5"/>
+  <rect x="14" y="14" width="880" height="1722" rx="22" fill="#FFE500" stroke="#0A0A0A" stroke-width="3.5"/>
   <!-- Main Cream Neo-Brutalist Backdrop Box -->
-  <rect x="4" y="4" width="880" height="1388" rx="22" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="3.5"/>
+  <rect x="4" y="4" width="880" height="1722" rx="22" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="3.5"/>
   <g clip-path="url(#boardClip)">
-    <rect x="-28" y="-28" width="956" height="1450" fill="url(#boardCaro)" class="board-caro"/>
+    <rect x="-28" y="-28" width="956" height="1784" fill="url(#boardCaro)" class="board-caro"/>
   </g>
 
   <g transform="translate(23, 24) scale(0.948)">
+<!-- Hard Brutalist Shadow -->
+  <rect x="14" y="14" width="880" height="312" rx="18" fill="#0A0A0A"/>
+  <!-- Main Yellow Card -->
+  <rect x="6" y="6" width="880" height="312" rx="18" fill="#FFE500" stroke="#0A0A0A" stroke-width="3.5"/>
+
+  <g clip-path="url(#heroFrameClip)">
+    <!-- Animated Scrolling Caro Grid -->
+    <rect x="-28" y="-28" width="956" height="376" fill="url(#caroYellow)" class="caro-bg"/>
+    <!-- Retro Titlebar -->
+    <rect x="6" y="6" width="880" height="44" fill="#0A0A0A"/>
+    <!-- Specular diagonal flash -->
+    <rect x="0" y="50" width="160" height="274" fill="url(#arcadeGlint)" class="glint"/>
+  </g>
+  <line x1="6" y1="50" x2="886" y2="50" stroke="#0A0A0A" stroke-width="3"/>
+
+  <!-- Topbar Left: Arcade Cartridge SVG Icon + Title -->
+  <g transform="translate(24, 17)">
+    <rect x="0" y="2" width="18" height="18" rx="3" fill="#FFE500"/>
+    <rect x="4" y="5" width="4" height="4" fill="#0A0A0A"/>
+    <rect x="10" y="5" width="4" height="4" fill="#0A0A0A"/>
+    <rect x="4" y="12" width="10" height="3" fill="#0A0A0A"/>
+  </g>
+  <text x="52" y="34" class="hd" fill="#FFE500" font-size="22" font-weight="700" letter-spacing="0.06em">BASDUY05 // HANOI · VIETNAM</text>
+
+  <!-- Waving Pixel Vietnam Flag -->
+  <g transform="translate(298, 17)">
+    <!-- Pixel Flagpole -->
+    <rect x="0" y="0" width="2.5" height="22" fill="#FFFDF5"/>
+    <rect x="-0.5" y="-1" width="3.5" height="2.5" fill="#FFE500"/>
+    <!-- Slice 1 -->
+    <g class="fw1">
+      <rect x="3" y="1" width="6.4" height="16" fill="#DA251D"/>
+    </g>
+    <!-- Slice 2 (Left half of pixel star) -->
+    <g class="fw2">
+      <rect x="9" y="1" width="6.4" height="16" fill="#DA251D"/>
+      <rect x="13" y="3.5" width="2.4" height="2" fill="#FFE500"/>
+      <rect x="9" y="6" width="6.4" height="2" fill="#FFE500"/>
+      <rect x="11" y="8" width="4.4" height="2" fill="#FFE500"/>
+      <rect x="10" y="10" width="4.4" height="2" fill="#FFE500"/>
+      <rect x="9.5" y="12" width="2.5" height="2" fill="#FFE500"/>
+    </g>
+    <!-- Slice 3 (Right half of pixel star) -->
+    <g class="fw3">
+      <rect x="15" y="1" width="6.4" height="16" fill="#DA251D"/>
+      <rect x="15" y="3.5" width="2" height="2" fill="#FFE500"/>
+      <rect x="15" y="6" width="6" height="2" fill="#FFE500"/>
+      <rect x="15" y="8" width="4" height="2" fill="#FFE500"/>
+      <rect x="16" y="10" width="4" height="2" fill="#FFE500"/>
+      <rect x="18" y="12" width="2.5" height="2" fill="#FFE500"/>
+    </g>
+    <!-- Slice 4 (Trailing edge with slight shadow fold) -->
+    <g class="fw4">
+      <rect x="21" y="1" width="6" height="16" fill="#C41E17"/>
+    </g>
+  </g>
+
+  <!-- Topbar Right: Live Equalizer Bars + Pixel Dot -->
+  <g transform="translate(760, 18)">
+    <rect x="0" y="0" width="5" height="18" fill="#FFE500" class="eq1"/>
+    <rect x="8" y="0" width="5" height="18" fill="#FFE500" class="eq2"/>
+    <rect x="16" y="0" width="5" height="18" fill="#FFE500" class="eq3"/>
+    <rect x="24" y="0" width="5" height="18" fill="#FFE500" class="eq4"/>
+    <rect x="32" y="0" width="5" height="18" fill="#FFE500" class="eq5"/>
+  </g>
+  <text x="810" y="34" class="hd" fill="#FFFDF5" font-size="19" font-weight="700" letter-spacing="0.06em">REC</text>
+  <circle cx="856" cy="27" r="5" fill="#FF3B30" class="twinkle-a"/>
+
+  <!-- Twinkling Pixel Stars -->
+  <g class="twinkle-a" transform="translate(566, 70)">
+    <rect x="5" y="0" width="4" height="14" fill="#0A0A0A"/>
+    <rect x="0" y="5" width="14" height="4" fill="#0A0A0A"/>
+  </g>
+  <g class="twinkle-b" transform="translate(576, 148)">
+    <rect x="4" y="0" width="3" height="11" fill="#0A0A0A"/>
+    <rect x="0" y="4" width="11" height="3" fill="#0A0A0A"/>
+  </g>
+
+  <!-- Main Headline -->
+  <text x="34" y="114" class="hd" fill="#0A0A0A" font-size="47" font-weight="800" letter-spacing="0.01em">HI, I'M NGUYỄN BÁ DUY</text>
+
+  <!-- Kinetic Tilting Neo-Brutalist Sticker -->
+  <g class="sticker">
+    <rect x="424" y="79" width="124" height="32" rx="6" fill="#0A0A0A"/>
+    <rect x="420" y="75" width="124" height="32" rx="6" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="2.5"/>
+    <polygon points="435,83 429,92 434,92 431,100 440,90 435,90" fill="#0A0A0A"/>
+    <text x="447" y="97" class="hd" fill="#0A0A0A" font-size="20" font-weight="800" letter-spacing="0.04em">VIBE &amp; CODE</text>
+  </g>
+
+  <!-- 3-Line Bio & Affiliation Block -->
+  <text x="36" y="143" class="bd" fill="#0A0A0A" font-size="14.5" font-weight="800">
+    Software Developer, AI Builder &amp; Visual Designer
+  </text>
+  <text x="36" y="164" class="bd" fill="#18181B" font-size="13.5" font-weight="700">
+    University of Transport Technology (UTT)
+  </text>
+  <text x="36" y="184" class="bd" fill="#18181B" font-size="13.5" font-weight="700">
+    AI in Action Cohort V - VinUniversity
+  </text>
+
+  <!-- Retro Terminal Switcher Box -->
+  <rect x="40" y="206" width="538" height="44" rx="8" fill="#0A0A0A"/>
+  <rect x="34" y="200" width="538" height="44" rx="8" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="2.5"/>
+  <path d="M48 216 L56 222 L48 228" stroke="#FFE500" stroke-width="3" stroke-linecap="square" fill="none"/>
+  <line x1="60" y1="228" x2="69" y2="228" stroke="#FFE500" stroke-width="3" stroke-linecap="square"/>
+
+  <g class="r1">
+    <text x="80" y="228" class="hd" fill="#FFFDF5" font-size="22.5" font-weight="600" letter-spacing="0.03em">PROMPT ENGINEERING · VIBE CODING &amp; AGENTS</text>
+  </g>
+  <g class="r2">
+    <text x="80" y="228" class="hd" fill="#FFE500" font-size="22.5" font-weight="600" letter-spacing="0.03em">COMPUTER VISION · DETECTION, MASK &amp; AUTOQC</text>
+  </g>
+  <g class="r3">
+    <text x="80" y="228" class="hd" fill="#FFFDF5" font-size="22.5" font-weight="600" letter-spacing="0.03em">BACKEND SYSTEMS · SPRING, FASTAPI &amp; CLOUD</text>
+  </g>
+  <rect x="548" y="212" width="10" height="20" fill="#FFE500" class="cursor"/>
+
+  <!-- Bottom Left Compact SVG Badge Strip -->
+  <g transform="translate(34, 264)">
+    <rect x="3" y="3" width="142" height="32" rx="6" fill="#0A0A0A"/>
+    <rect x="0" y="0" width="142" height="32" rx="6" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="2.5"/>
+    <path d="M18 8 C14 8 11 11 11 15 C11 20 18 25 18 25 C18 25 25 20 25 15 C25 11 22 8 18 8 Z M18 17.5 C16.6 17.5 15.5 16.4 15.5 15 C15.5 13.6 16.6 12.5 18 12.5 C19.4 12.5 20.5 13.6 20.5 15 C20.5 16.4 19.4 17.5 18 17.5 Z" fill="#0A0A0A"/>
+    <text x="33" y="21" class="bd" fill="#0A0A0A" font-size="12.5" font-weight="800">Hanoi, Vietnam</text>
+
+    <rect x="157" y="3" width="174" height="32" rx="6" fill="#0A0A0A"/>
+    <rect x="154" y="0" width="174" height="32" rx="6" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="2.5"/>
+    <polygon points="174,8 168,17 173,17 170,25 180,15 175,15" fill="#0A0A0A"/>
+    <text x="190" y="21" class="bd" fill="#0A0A0A" font-size="12.5" font-weight="800">AI &amp; Vision Builder</text>
+
+    <rect x="345" y="3" width="194" height="32" rx="6" fill="#0A0A0A"/>
+    <rect x="342" y="0" width="194" height="32" rx="6" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="2.5"/>
+    <path d="M357 12 L352 16 L357 20 M365 12 L370 16 L365 20 M362 11 L360 21" stroke="#0A0A0A" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <text x="378" y="21" class="bd" fill="#0A0A0A" font-size="12.5" font-weight="800">Prompt · Code · Design</text>
+  </g>
+
+  <!-- Right Side Arcade Status Card (Independent, non-program specific) -->
+  <rect x="614" y="82" width="248" height="214" rx="12" fill="#0A0A0A"/>
+  <rect x="608" y="76" width="248" height="214" rx="12" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="3"/>
+  <rect x="608" y="76" width="248" height="34" rx="9" fill="#0A0A0A"/>
+  <rect x="608" y="98" width="248" height="12" fill="#0A0A0A"/>
+  <text x="624" y="99" class="hd" fill="#FFE500" font-size="20" font-weight="700" letter-spacing="0.06em">DEV // WORKBENCH</text>
+
+  <g class="gear">
+    <circle cx="830" cy="93" r="9" fill="none" stroke="#FFE500" stroke-width="3.2" stroke-dasharray="3.8 2.5"/>
+    <circle cx="830" cy="93" r="3.5" fill="#0A0A0A" stroke="#FFE500" stroke-width="1.8"/>
+  </g>
+
+  <text x="626" y="144" class="hd" fill="#0A0A0A" font-size="30" font-weight="800">BUILD &amp; SHIP</text>
+  <text x="626" y="167" class="bd" fill="#27272A" font-size="12.5" font-weight="700">AI Systems · Backend · UI Craft</text>
+  <text x="626" y="186" class="bd" fill="#52525B" font-size="11.5" font-weight="700">Open to engineering collaborations</text>
+
+  <text x="626" y="218" class="hd" fill="#0A0A0A" font-size="17" font-weight="700" letter-spacing="0.05em">FOCUS METER</text>
+  <text x="838" y="218" class="hd" fill="#0A0A0A" font-size="17" font-weight="800" text-anchor="end">ONLINE</text>
+  <rect x="626" y="226" width="212" height="22" rx="4" fill="#0A0A0A"/>
+  <rect x="630" y="230" width="16" height="14" fill="#FFE500"/>
+  <rect x="649" y="230" width="16" height="14" fill="#FFE500"/>
+  <rect x="668" y="230" width="16" height="14" fill="#FFE500"/>
+  <rect x="687" y="230" width="16" height="14" fill="#FFE500"/>
+  <rect x="706" y="230" width="16" height="14" fill="#FFE500"/>
+  <rect x="725" y="230" width="16" height="14" fill="#FFE500"/>
+  <rect x="744" y="230" width="16" height="14" fill="#FFE500"/>
+  <rect x="763" y="230" width="16" height="14" fill="#FFE500"/>
+  <rect x="782" y="230" width="16" height="14" fill="#FFE500"/>
+  <rect x="801" y="230" width="16" height="14" fill="#FFE500" class="xp-blink"/>
+  <rect x="820" y="230" width="14" height="14" fill="#27272A"/>
+
+  <text x="626" y="270" class="hd" fill="#0A0A0A" font-size="16" font-weight="700" letter-spacing="0.04em">SHIPPING CLEAN CODE &amp; PIXELS</text>
+  </g>
+
+  <g transform="translate(23, 358) scale(0.948)">
 <!-- LEFT CARD: 01 // PLAYER PROFILE -->
   <rect x="12" y="12" width="384" height="336" rx="16" fill="#0A0A0A"/>
   <rect x="6" y="6" width="384" height="336" rx="16" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="3"/>
@@ -411,7 +700,7 @@
   </g>
   </g>
 
-  <g transform="translate(23, 378) scale(0.948)">
+  <g transform="translate(23, 712) scale(0.948)">
 <!-- CARD 1: Smart Vision Annotator (Anonymized) -->
   <rect x="12" y="12" width="280" height="236" rx="16" fill="#0A0A0A"/>
   <rect x="6" y="6" width="280" height="236" rx="16" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="3"/>
@@ -505,7 +794,7 @@
   <text x="828" y="215" class="hd" fill="#FFE500" font-size="17" font-weight="700" text-anchor="middle">PROMPTS</text>
   </g>
 
-  <g transform="translate(23, 637) scale(0.948)">
+  <g transform="translate(23, 971) scale(0.948)">
 <rect x="12" y="12" width="432" height="128" rx="14" fill="#0A0A0A"/>
   <rect x="6" y="6" width="432" height="128" rx="14" fill="#FFE500" stroke="#0A0A0A" stroke-width="3"/>
   <g clip-path="url(#tm0)">
@@ -703,7 +992,7 @@
   </g>
   </g>
 
-  <g transform="translate(23, 928) scale(0.948)">
+  <g transform="translate(23, 1262) scale(0.948)">
 <!-- TOP LEFT: GITHUB STATS CARD (Cream + Yellow Accent + Rank Ring) -->
   <rect x="12" y="12" width="432" height="168" rx="16" fill="#0A0A0A"/>
   <rect x="6" y="6" width="432" height="168" rx="16" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="3"/>
@@ -810,7 +1099,7 @@
   <text x="862" y="324" class="hd" fill="#0A0A0A" font-size="20" font-weight="800" text-anchor="end">— GRACE HOPPER</text>
   </g>
 
-  <g transform="translate(23, 1285) scale(0.948)">
+  <g transform="translate(23, 1619) scale(0.948)">
 <rect x="12" y="12" width="880" height="72" rx="14" fill="#FFE500" stroke="#0A0A0A" stroke-width="3"/>
   <rect x="6" y="6" width="880" height="72" rx="14" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="3"/>
 

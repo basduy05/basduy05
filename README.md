@@ -2,18 +2,10 @@
   <a href="https://github.com/basduy05?tab=followers" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/followers/basduy05?label=FOLLOWERS&style=for-the-badge&color=FFE500&labelColor=0A0A0A&logo=github&logoColor=FFE500" alt="Followers" /></a>&nbsp;<a href="https://github.com/basduy05?tab=following" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/FOLLOWING-1-0A0A0A?style=for-the-badge&labelColor=FFE500&logo=github&logoColor=0A0A0A" alt="Following" /></a>&nbsp;<a href="https://github.com/basduy05" target="_blank" rel="noopener noreferrer"><img src="https://komarev.com/ghpvc/?username=basduy05&label=PROFILE%20VIEWS&color=0A0A0A&style=for-the-badge" alt="Profile Views" /></a>
 </p>
 
-<div align="center">
-  <img src="./assets/hero-arcade.svg?v=3" width="100%" alt="basduy05 — Playful Neo-Brutalist Hero" />
-</div>
-
-<br />
-
 <p align="center">
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=basduy05@gmail.com" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-email.svg" width="52" alt="Email" /></a>&nbsp;<a href="https://linkedin.com/in/basduy05" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-linkedin.svg" width="52" alt="LinkedIn" /></a>&nbsp;<a href="https://github.com/basduy05" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-github.svg" width="52" alt="GitHub" /></a>&nbsp;<a href="https://facebook.com/basduy05" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-facebook.svg" width="52" alt="Facebook" /></a>&nbsp;<a href="https://instagram.com/basduy05" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-instagram.svg" width="52" alt="Instagram" /></a>&nbsp;<a href="https://youtube.com/c/basduy05" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-youtube.svg" width="52" alt="YouTube" /></a>&nbsp;<a href="https://tiktok.com/@basduy05" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-tiktok.svg" width="52" alt="TikTok" /></a>
 </p>
 
-<br />
-
 <div align="center">
-  <img src="./assets/arcade-board.svg?v=1" width="100%" alt="basduy05 — Neo-Brutalist Showcase Board" />
+  <img src="./assets/arcade-board.svg?v=2" width="100%" alt="basduy05 — Full Unified Neo-Brutalist Showcase Board" />
 </div>
