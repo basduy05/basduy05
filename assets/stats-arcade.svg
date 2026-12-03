@@ -68,6 +68,7 @@
     }
   </style>
 
+  <!-- LIVE_STATS_START -->
   <!-- TOP LEFT: GITHUB STATS CARD (Cream + Yellow Accent + Rank Ring) -->
   <rect x="12" y="12" width="432" height="168" rx="16" fill="#0A0A0A"/>
   <rect x="6" y="6" width="432" height="168" rx="16" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="3"/>
@@ -81,9 +82,9 @@
   <!-- Stats Rows -->
   <g class="bd" font-size="12.5" font-weight="700" fill="#18181B">
     <text x="26" y="66">Total Stars</text><text x="198" y="66" class="hd" font-size="19" font-weight="800" fill="#0A0A0A" text-anchor="end">2</text>
-    <text x="26" y="89">Total Commits</text><text x="198" y="89" class="hd" font-size="19" font-weight="800" fill="#0A0A0A" text-anchor="end">438</text>
+    <text x="26" y="89">Total Commits</text><text x="198" y="89" class="hd" font-size="19" font-weight="800" fill="#0A0A0A" text-anchor="end">454</text>
     <text x="26" y="112">Pull Requests</text><text x="198" y="112" class="hd" font-size="19" font-weight="800" fill="#0A0A0A" text-anchor="end">7</text>
-    <text x="26" y="135">Public Repos</text><text x="198" y="135" class="hd" font-size="19" font-weight="800" fill="#0A0A0A" text-anchor="end">34</text>
+    <text x="26" y="135">Public Repos</text><text x="198" y="135" class="hd" font-size="19" font-weight="800" fill="#0A0A0A" text-anchor="end">33</text>
     <text x="26" y="158">Contributed To</text><text x="198" y="158" class="hd" font-size="19" font-weight="800" fill="#0A0A0A" text-anchor="end">4</text>
   </g>
 
@@ -99,7 +100,7 @@
   <line x1="454" y1="40" x2="886" y2="40" stroke="#27272A" stroke-width="2"/>
 
   <!-- 3 Streak Columns -->
-  <text x="526" y="96" class="hd" fill="#FFE500" font-size="40" font-weight="800" text-anchor="middle">590</text>
+  <text x="526" y="96" class="hd" fill="#FFE500" font-size="40" font-weight="800" text-anchor="middle">612</text>
   <text x="526" y="120" class="bd" fill="#FFFDF5" font-size="11.5" font-weight="700" text-anchor="middle">Contributions</text>
   <text x="526" y="140" class="hd" fill="#A1A1AA" font-size="14" text-anchor="middle">2021 – PRESENT</text>
 
@@ -109,7 +110,7 @@
   <g class="flame">
     <polygon points="670,54 662,67 668,67 665,76 677,64 671,64" fill="#FFE500"/>
   </g>
-  <text x="670" y="106" class="hd" fill="#FFFDF5" font-size="34" font-weight="800" text-anchor="middle">1</text>
+  <text x="670" y="106" class="hd" fill="#FFFDF5" font-size="34" font-weight="800" text-anchor="middle">8</text>
   <text x="670" y="150" class="hd" fill="#FFE500" font-size="16" font-weight="700" text-anchor="middle">CURRENT STREAK</text>
 
   <line x1="742" y1="56" x2="742" y2="156" stroke="#27272A" stroke-width="2"/>
@@ -127,30 +128,25 @@
   <rect x="6" y="190" width="372" height="34" rx="13" fill="#0A0A0A"/>
   <rect x="6" y="212" width="372" height="12" fill="#0A0A0A"/>
   <text x="24" y="212" class="hd" fill="#FFE500" font-size="19" font-weight="700" letter-spacing="0.06em">TOP // LANGUAGES</text>
-  
   <text x="24" y="248" class="bd" fill="#0A0A0A" font-size="11.5" font-weight="800">JavaScript</text>
   <rect x="100" y="239" width="210" height="11" rx="3" fill="#0A0A0A"/>
-  <rect x="102" y="241" width="204" height="7" rx="2" fill="#FFE500"/>
+  <rect x="102" y="241" width="115" height="7" rx="2" fill="#FFE500"/>
   <text x="356" y="248" class="hd" fill="#0A0A0A" font-size="15.5" font-weight="800" text-anchor="end">55.8%</text>
-
   <text x="24" y="270" class="bd" fill="#0A0A0A" font-size="11.5" font-weight="800">PHP</text>
   <rect x="100" y="261" width="210" height="11" rx="3" fill="#0A0A0A"/>
-  <rect x="102" y="263" width="118" height="7" rx="2" fill="#FFE500"/>
+  <rect x="102" y="263" width="60" height="7" rx="2" fill="#FFE500"/>
   <text x="356" y="270" class="hd" fill="#0A0A0A" font-size="15.5" font-weight="800" text-anchor="end">29.3%</text>
-
   <text x="24" y="292" class="bd" fill="#0A0A0A" font-size="11.5" font-weight="800">Jupyter</text>
   <rect x="100" y="283" width="210" height="11" rx="3" fill="#0A0A0A"/>
-  <rect x="102" y="285" width="54" height="7" rx="2" fill="#FFE500"/>
+  <rect x="102" y="285" width="19" height="7" rx="2" fill="#FFE500"/>
   <text x="356" y="292" class="hd" fill="#0A0A0A" font-size="15.5" font-weight="800" text-anchor="end">9.4%</text>
-
   <text x="24" y="314" class="bd" fill="#0A0A0A" font-size="11.5" font-weight="800">Python</text>
   <rect x="100" y="305" width="210" height="11" rx="3" fill="#0A0A0A"/>
-  <rect x="102" y="307" width="32" height="7" rx="2" fill="#FFE500"/>
-  <text x="356" y="314" class="hd" fill="#0A0A0A" font-size="15.5" font-weight="800" text-anchor="end">4.3%</text>
-
+  <rect x="102" y="307" width="12" height="7" rx="2" fill="#FFE500"/>
+  <text x="356" y="314" class="hd" fill="#0A0A0A" font-size="15.5" font-weight="800" text-anchor="end">4.2%</text>
   <text x="24" y="336" class="bd" fill="#0A0A0A" font-size="11.5" font-weight="800">C++</text>
   <rect x="100" y="327" width="210" height="11" rx="3" fill="#0A0A0A"/>
-  <rect x="102" y="329" width="18" height="7" rx="2" fill="#FFE500"/>
+  <rect x="102" y="329" width="12" height="7" rx="2" fill="#FFE500"/>
   <text x="356" y="336" class="hd" fill="#0A0A0A" font-size="15.5" font-weight="800" text-anchor="end">1.3%</text>
 
   <!-- BOTTOM RIGHT: DEV QUOTE CARD (Cream + Yellow Left Accent) -->
@@ -164,12 +160,9 @@
   <text x="414" y="212" class="hd" fill="#FFE500" font-size="19" font-weight="700" letter-spacing="0.06em">LOG // ENGINEERING PRINCIPLE</text>
 
   <rect x="416" y="242" width="6" height="82" rx="3" fill="#FFE500" stroke="#0A0A0A" stroke-width="1.5"/>
-  <text x="434" y="266" class="bd" fill="#0A0A0A" font-size="15.5" font-weight="800">
-    “One accurate measurement is worth more
-  </text>
-  <text x="434" y="290" class="bd" fill="#0A0A0A" font-size="15.5" font-weight="800">
-    than a thousand expert opinions.”
-  </text>
-  <rect x="720" y="275" width="9" height="17" fill="#0A0A0A" class="q-cur"/>
+  <text x="434" y="266" class="bd" fill="#0A0A0A" font-size="15.5" font-weight="800">“One accurate measurement is worth more</text>
+  <text x="434" y="290" class="bd" fill="#0A0A0A" font-size="15.5" font-weight="800">than a thousand expert opinions.”</text>
+  <rect x="710" y="275" width="9" height="17" fill="#0A0A0A" class="q-cur"/>
   <text x="862" y="324" class="hd" fill="#0A0A0A" font-size="20" font-weight="800" text-anchor="end">— GRACE HOPPER</text>
+  <!-- LIVE_STATS_END -->
 </svg>
