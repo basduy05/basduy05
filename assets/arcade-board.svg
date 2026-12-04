@@ -1007,7 +1007,7 @@
   <!-- Stats Rows -->
   <g class="bd" font-size="12.5" font-weight="700" fill="#18181B">
     <text x="26" y="66">Total Stars</text><text x="198" y="66" class="hd" font-size="19" font-weight="800" fill="#0A0A0A" text-anchor="end">2</text>
-    <text x="26" y="89">Total Commits</text><text x="198" y="89" class="hd" font-size="19" font-weight="800" fill="#0A0A0A" text-anchor="end">472</text>
+    <text x="26" y="89">Total Commits</text><text x="198" y="89" class="hd" font-size="19" font-weight="800" fill="#0A0A0A" text-anchor="end">475</text>
     <text x="26" y="112">Pull Requests</text><text x="198" y="112" class="hd" font-size="19" font-weight="800" fill="#0A0A0A" text-anchor="end">7</text>
     <text x="26" y="135">Public Repos</text><text x="198" y="135" class="hd" font-size="19" font-weight="800" fill="#0A0A0A" text-anchor="end">35</text>
     <text x="26" y="158">Contributed To</text><text x="198" y="158" class="hd" font-size="19" font-weight="800" fill="#0A0A0A" text-anchor="end">4</text>
@@ -1068,7 +1068,7 @@
   <text x="24" y="314" class="bd" fill="#0A0A0A" font-size="11.5" font-weight="800">Python</text>
   <rect x="100" y="305" width="210" height="11" rx="3" fill="#0A0A0A"/>
   <rect x="102" y="307" width="12" height="7" rx="2" fill="#FFE500"/>
-  <text x="356" y="314" class="hd" fill="#0A0A0A" font-size="15.5" font-weight="800" text-anchor="end">4.6%</text>
+  <text x="356" y="314" class="hd" fill="#0A0A0A" font-size="15.5" font-weight="800" text-anchor="end">4.7%</text>
   <text x="24" y="336" class="bd" fill="#0A0A0A" font-size="11.5" font-weight="800">C++</text>
   <rect x="100" y="327" width="210" height="11" rx="3" fill="#0A0A0A"/>
   <rect x="102" y="329" width="12" height="7" rx="2" fill="#FFE500"/>
