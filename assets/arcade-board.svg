@@ -1085,10 +1085,10 @@
   <text x="414" y="212" class="hd" fill="#FFE500" font-size="19" font-weight="700" letter-spacing="0.06em">LOG // ENGINEERING PRINCIPLE</text>
 
   <rect x="416" y="242" width="6" height="82" rx="3" fill="#FFE500" stroke="#0A0A0A" stroke-width="1.5"/>
-  <text x="434" y="266" class="bd" fill="#0A0A0A" font-size="15.5" font-weight="800">“One accurate measurement is worth more</text>
-  <text x="434" y="290" class="bd" fill="#0A0A0A" font-size="15.5" font-weight="800">than a thousand expert opinions.”</text>
-  <rect x="710" y="275" width="9" height="17" fill="#0A0A0A" class="q-cur"/>
-  <text x="862" y="324" class="hd" fill="#0A0A0A" font-size="20" font-weight="800" text-anchor="end">— GRACE HOPPER</text>
+  <text x="434" y="266" class="bd" fill="#0A0A0A" font-size="15.5" font-weight="800">“What one programmer can do in one</text>
+  <text x="434" y="290" class="bd" fill="#0A0A0A" font-size="15.5" font-weight="800">month, two programmers can do in two…”</text>
+  <rect x="750" y="275" width="9" height="17" fill="#0A0A0A" class="q-cur"/>
+  <text x="862" y="324" class="hd" fill="#0A0A0A" font-size="20" font-weight="800" text-anchor="end">— FRED BROOKS</text>
   <!-- LIVE_STATS_END -->
   </g>
 
