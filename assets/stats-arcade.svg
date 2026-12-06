@@ -100,7 +100,7 @@
   <line x1="454" y1="40" x2="886" y2="40" stroke="#27272A" stroke-width="2"/>
 
   <!-- 3 Streak Columns -->
-  <text x="526" y="96" class="hd" fill="#FFE500" font-size="40" font-weight="800" text-anchor="middle">661</text>
+  <text x="526" y="96" class="hd" fill="#FFE500" font-size="40" font-weight="800" text-anchor="middle">664</text>
   <text x="526" y="120" class="bd" fill="#FFFDF5" font-size="11.5" font-weight="700" text-anchor="middle">Contributions</text>
   <text x="526" y="140" class="hd" fill="#A1A1AA" font-size="14" text-anchor="middle">2021 – PRESENT</text>
 
@@ -110,7 +110,7 @@
   <g class="flame">
     <polygon points="670,54 662,67 668,67 665,76 677,64 671,64" fill="#FFE500"/>
   </g>
-  <text x="670" y="106" class="hd" fill="#FFFDF5" font-size="34" font-weight="800" text-anchor="middle">11</text>
+  <text x="670" y="106" class="hd" fill="#FFFDF5" font-size="34" font-weight="800" text-anchor="middle">12</text>
   <text x="670" y="150" class="hd" fill="#FFE500" font-size="16" font-weight="700" text-anchor="middle">CURRENT STREAK</text>
 
   <line x1="742" y1="56" x2="742" y2="156" stroke="#27272A" stroke-width="2"/>
@@ -160,9 +160,9 @@
   <text x="414" y="212" class="hd" fill="#FFE500" font-size="19" font-weight="700" letter-spacing="0.06em">LOG // ENGINEERING PRINCIPLE</text>
 
   <rect x="416" y="242" width="6" height="82" rx="3" fill="#FFE500" stroke="#0A0A0A" stroke-width="1.5"/>
-  <text x="434" y="266" class="bd" fill="#0A0A0A" font-size="15.5" font-weight="800">“What one programmer can do in one</text>
-  <text x="434" y="290" class="bd" fill="#0A0A0A" font-size="15.5" font-weight="800">month, two programmers can do in two…”</text>
-  <rect x="750" y="275" width="9" height="17" fill="#0A0A0A" class="q-cur"/>
-  <text x="862" y="324" class="hd" fill="#0A0A0A" font-size="20" font-weight="800" text-anchor="end">— FRED BROOKS</text>
+  <text x="434" y="266" class="bd" fill="#0A0A0A" font-size="15.5" font-weight="800">“One accurate measurement is worth more</text>
+  <text x="434" y="290" class="bd" fill="#0A0A0A" font-size="15.5" font-weight="800">than a thousand expert opinions.”</text>
+  <rect x="710" y="275" width="9" height="17" fill="#0A0A0A" class="q-cur"/>
+  <text x="862" y="324" class="hd" fill="#0A0A0A" font-size="20" font-weight="800" text-anchor="end">— GRACE HOPPER</text>
   <!-- LIVE_STATS_END -->
 </svg>
