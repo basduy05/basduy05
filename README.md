@@ -3,7 +3,7 @@
 </p>
 
 <div align="center">
-  <img src="./assets/arcade-board.svg?v=32" width="100%" alt="basduy05 — Full Unified Neo-Brutalist Showcase Board" />
+  <img src="./assets/arcade-board.svg?v=33" width="100%" alt="basduy05 — Full Unified Neo-Brutalist Showcase Board" />
 </div>
 
 <p align="center">
