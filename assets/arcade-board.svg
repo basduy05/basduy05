@@ -1085,10 +1085,10 @@
   <text x="414" y="212" class="hd" fill="#FFE500" font-size="19" font-weight="700" letter-spacing="0.06em">LOG // ENGINEERING PRINCIPLE</text>
 
   <rect x="416" y="242" width="6" height="82" rx="3" fill="#FFE500" stroke="#0A0A0A" stroke-width="1.5"/>
-  <text x="434" y="266" class="bd" fill="#0A0A0A" font-size="15.5" font-weight="800">“If you learn how to solve problems, you</text>
-  <text x="434" y="290" class="bd" fill="#0A0A0A" font-size="15.5" font-weight="800">can go through life and do pretty well.”</text>
-  <rect x="766" y="275" width="9" height="17" fill="#0A0A0A" class="q-cur"/>
-  <text x="862" y="324" class="hd" fill="#0A0A0A" font-size="20" font-weight="800" text-anchor="end">— GARY KILDALL</text>
+  <text x="434" y="266" class="bd" fill="#0A0A0A" font-size="15.5" font-weight="800">“It’s all talk until the code runs.”</text>
+  <text x="434" y="290" class="bd" fill="#0A0A0A" font-size="15.5" font-weight="800"></text>
+  <rect x="734" y="251" width="9" height="17" fill="#0A0A0A" class="q-cur"/>
+  <text x="862" y="324" class="hd" fill="#0A0A0A" font-size="20" font-weight="800" text-anchor="end">— WARD CUNNINGHAM</text>
   <!-- LIVE_STATS_END -->
   </g>
 
